@@ -25,14 +25,12 @@ p {
     font-family: Impact, sans-serif;
 }
 img{
-    display: flex;
-    max-width: 100%;
+    display: block;
+    max-width: 50%;
     height: auto;
     margin: 5px auto;
 }
-.img-1{
-    max-width: 60px;
-}
+
 
 /* MENU: ROTAS COMO BOTÕES */
 nav.menu {
@@ -65,7 +63,16 @@ nav.menu {
     background-color: rgb(209, 126, 32);
     transform: translateY(-2px);
 }
+/* PÁGINAS INTERNAS */
+.pagina {
+    max-width: 900px;
+    margin: 0 auto;
+}
 
+.intro {
+    margin: 10px auto;
+    max-width: 600px;
+}
 footer{
     text-align: center;
     padding: 15px;
