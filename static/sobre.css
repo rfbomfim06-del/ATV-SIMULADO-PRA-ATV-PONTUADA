@@ -36,9 +36,12 @@ nav.menu {
     position: fixed;
     top: 0;
     left: 0;
+    bottom: auto;           /* Impede que o menu estique até o rodapé */
+    height: auto;           /* Garante que a altura seja apenas a dos botões */
     width: 100%;
     display: flex;
     justify-content: center;
+    align-items: center;    /* Impede que os botões estiquem verticalmente */
     gap: 12px;
     padding: 15px;
     background-color: rgba(255, 255, 255, 0.55);
@@ -48,6 +51,7 @@ nav.menu {
 
 .botao {
     display: inline-block;
+    height: auto;           /* Garante que o botão não herde altura de outro lugar */
     padding: 10px 24px;
     background-color: rgba(209, 126, 32, 0.795);
     color: #ffffff;
@@ -62,6 +66,7 @@ nav.menu {
     background-color: rgb(209, 126, 32);
     transform: translateY(-2px);
 }
+
 /* PÁGINAS INTERNAS */
 .pagina {
     max-width: 900px;
@@ -72,12 +77,33 @@ nav.menu {
     margin: 10px auto;
     max-width: 600px;
 }
+
+/*
 footer{
     text-align: center;
     padding: 15px;
     width: 100%;
     bottom: 0;
+    left: 0;
+    padding: 8px;
+    background-color: rgba(255, 255, 255, 0.55);
+    margin-bottom: 0;
+}*/
+
+footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 15px 0;
+    background-color: rgba(255, 255, 255, 0.55); /* Mesma faixa clara do menu */
+    backdrop-filter: blur(4px);
+    text-align: center;
+    font-weight: bold;
+    color: #000000;
+    z-index: 10;
 }
+
 body{
     font-family: Arial, Helvetica, sans-serif;
     background-position: center;
