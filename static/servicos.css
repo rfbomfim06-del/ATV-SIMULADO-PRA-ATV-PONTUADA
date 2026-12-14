@@ -1,3 +1,4 @@
+/* RESET DO NAVEGADOR */
 * {
     margin: 0;
     padding: 0;
@@ -14,7 +15,7 @@ body {
     padding: 90px 20px 100px; /* espaço para o menu e o rodapé fixos */
 }
 
-.body-servicos { background-color: #f8680b; }
+.body-servicos { background-color: #fbe9d0; }
 
 h1 {
     text-align: center;
@@ -80,6 +81,14 @@ nav.menu {
 .intro {
     margin: 10px auto;
     max-width: 600px;
+}
+
+.legenda {
+    position: absolute;
+    top: 55%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 80%;
 }
 
 
