@@ -79,8 +79,11 @@ footer{
     bottom: 0;
 }
 body{
+    font-family: Arial, Helvetica, sans-serif;
     background-position: center;
     background-size: cover;
     background-repeat: no-repeat;
     background-attachment: fixed;
+    min-height: 100vh;
+    padding: 90px 20px 100px; /* espaço para o menu e o rodapé fixos */
 }
